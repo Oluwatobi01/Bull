@@ -1,0 +1,5 @@
+{
+  "name": "BullCrypto AI",
+  "description": "An intelligent cryptocurrency dashboard featuring real-time market sentiment analysis and an AI-powered crypto advisor using Google Gemini.",
+  "requestFramePermissions": []
+}
